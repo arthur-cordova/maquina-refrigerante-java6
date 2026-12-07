@@ -33,6 +33,11 @@ docs/images/ Capturas dos testes e metricas antes/depois
 
 ## Refatoracao
 
+`MaquinaRefrigeranteServiceOld` e uma copia de referencia da implementacao
+anterior a refatoracao. Ela existe para demonstrar e medir a versao original;
+`MaquinaRefrigeranteService`, usada pela aplicacao, permanece como a versao
+refatorada.
+
 Antes da refatoracao, `efetuarCompra` concentrava validacao do pagamento,
 busca combinatoria do troco, verificacao de limite e atualizacao dos saldos,
 estoque e vendas.
@@ -51,6 +56,14 @@ Depois da refatoracao:
 
 Uma compra recusada continua sem alterar estoque, fundo de troco, receita ou
 historico de vendas.
+
+A classe de referencia tambem possui testes dedicados em
+`MaquinaRefrigeranteServiceOldTest`.
+
+No estado atual do projeto, a suite da implementacao refatorada tem cinco
+testes e a suite de referencia antiga tem tres, totalizando oito testes. As
+capturas e os resultados historicos abaixo mostram os cinco testes da suite
+principal, registrados antes da inclusao da suite de referencia.
 
 ## Resultados dos testes JUnit
 
